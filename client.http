@@ -1,0 +1,4 @@
+### get
+GET https://api.poolapack.id/api/produk-post/show-all/tylban45
+Content-Type: application/json
+x-poolpack-secretkey: docqxey9p2j4shs1ms57szlv2knyuebja2b36chm
